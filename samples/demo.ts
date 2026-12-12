@@ -15,7 +15,7 @@ const cart = cartTotal(
 );
 console.log(`Cart: subtotal ${formatBaht(cart.subtotal)}, discount ${formatBaht(cart.discount)}, total ${formatBaht(cart.total)}`);
 
-console.log(`Order ${orderNumber(new Date(2026, 0, 15), 42)}: ${statusLabel("verifying")} / ${statusLabel("verifying", "th")}`);
+console.log(`Order ${orderNumber(new Date(2026, 4, 20), 42)}: ${statusLabel("verifying")} / ${statusLabel("verifying", "th")}`);
 console.log(`pending -> paid allowed? ${canMove("pending", "paid")}`);
 console.log(`verifying -> paid allowed? ${canMove("verifying", "paid")}`);
 

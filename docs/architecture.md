@@ -9,7 +9,7 @@ This page describes how the BOTKRIT store is put together at the level of ideas.
 | Web app (Next.js App Router) | Server-rendered pages for the storefront, account, member, courses, updates, terms and admin areas |
 | Client components (React) | Cart state, buy boxes, lesson player, chat widget, charts |
 | API route handlers | All reads and writes that need a session or business rules, in four groups: store, account, admin and webhooks |
-| Supabase Postgres | Products, plans, orders, order items, payments, licences, coupons, courses, lessons, progress, reviews and product updates |
+| Supabase Postgres | Product data, orders and licences |
 | Supabase Auth | Customer sign-up, login and sessions |
 | Supabase Storage | Product files, course files and uploaded payment slips |
 | Cloudflare Workers | Runs the Next.js server at the edge through OpenNext |
@@ -34,7 +34,7 @@ Cart ──► Quote (server recalculates prices, member discount, coupon)
 ```
 
 - The browser only sends product IDs and a coupon code. The server works out every amount.
-- An order moves through a fixed set of statuses: pending, verifying, paid, rejected, cancelled.
+- Each order has an order status that changes as its payment is checked.
 
 ### 3. Licences and downloads
 

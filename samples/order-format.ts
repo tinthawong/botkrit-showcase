@@ -39,5 +39,5 @@ export function orderNumber(createdAt: Date, sequence: number): string {
   const y = createdAt.getFullYear();
   const m = String(createdAt.getMonth() + 1).padStart(2, "0");
   const d = String(createdAt.getDate()).padStart(2, "0");
-  return `BK-${y}${m}${d}-${String(sequence).padStart(4, "0")}`;
+  return `ORD-${y}${m}${d}-${String(sequence).padStart(4, "0")}`;
 }

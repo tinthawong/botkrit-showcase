@@ -9,9 +9,9 @@ export interface TierRule {
 // Example values for the showcase; real store settings may differ.
 export const TIERS: Record<Tier, TierRule> = {
   member: { label: "Member", minProducts: 0, discountPercent: 0 },
-  silver: { label: "Silver", minProducts: 2, discountPercent: 10 },
-  gold: { label: "Gold", minProducts: 5, discountPercent: 20 },
-  vip: { label: "VIP", minProducts: Number.POSITIVE_INFINITY, discountPercent: 30 },
+  silver: { label: "Silver", minProducts: 3, discountPercent: 5 },
+  gold: { label: "Gold", minProducts: 6, discountPercent: 10 },
+  vip: { label: "VIP", minProducts: Number.POSITIVE_INFINITY, discountPercent: 15 },
 };
 
 const EARNED_ORDER: Tier[] = ["gold", "silver", "member"];
